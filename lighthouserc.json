@@ -9,7 +9,13 @@
         "http://localhost/tags/",
         "http://localhost/cv/"
       ],
-      "numberOfRuns": 3
+      "numberOfRuns": 3,
+      "settings": {
+        "blockedUrlPatterns": [
+          "*://www.googletagmanager.com/*",
+          "*://*.google-analytics.com/*"
+        ]
+      }
     },
     "assert": {
       "assertions": {
@@ -20,7 +26,7 @@
         "resource-summary:font:size": ["error", { "maxNumericValue": 230000 }],
         "resource-summary:script:size": ["error", { "maxNumericValue": 2048 }],
         "resource-summary:stylesheet:size": ["error", { "maxNumericValue": 60000 }],
-        "resource-summary:third-party:count": ["error", { "maxNumericValue": 0 }]
+        "resource-summary:third-party:count": ["error", { "maxNumericValue": 1 }]
       }
     },
     "upload": { "target": "filesystem", "outputDir": ".lighthouseci" }

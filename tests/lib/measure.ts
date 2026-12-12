@@ -12,6 +12,7 @@ export const PAGES = [
   '/blog/kates-getting-started/',
   '/mathematics/',
   '/mathematics/basel-problem/',
+  '/mathematics/riemann-hypothesis/',
   '/lab/',
   '/tags/',
   '/reading/',
@@ -23,6 +24,7 @@ export const ARTICLES = [
   '/blog/evolutionary-algorithms/',
   '/blog/kates-getting-started/',
   '/mathematics/basel-problem/',
+  '/mathematics/riemann-hypothesis/',
   '/dev/kitchen-sink/',
 ] as const;
 

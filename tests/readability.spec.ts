@@ -28,7 +28,7 @@ const NOTE = '/dev/kitchen-sink/';
 // First-screen rules hold for an ordinary note; the kitchen sink's fact sheet carries every row at once.
 const TYPICAL = '/dev/typical-note/';
 const POSTS = ['/blog/evolutionary-algorithms/', '/blog/kates-getting-started/'];
-const MATH = ['/mathematics/basel-problem/'];
+const MATH = ['/mathematics/basel-problem/', '/mathematics/riemann-hypothesis/'];
 const REAL_ARTICLES = [...POSTS, ...MATH, ...LAB_NOTES];
 const { xs, phone, phoneShort, tablet, laptop, desktop, wide } = VIEWPORTS;
 
